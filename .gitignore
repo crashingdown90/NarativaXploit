@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Output files
+output/results/*.txt
+output/logs/*.txt
+output/domains/*.txt
+!output/results/.gitkeep
+!output/logs/.gitkeep
+!output/domains/.gitkeep
+
+# Data files
+data/cms/*.txt
+data/domains/*.txt
+!data/cms/.gitkeep
+!data/domains/.gitkeep
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Sensitive data
+*.pem
+config/cert.pem
+config/key.pem
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Personal notes
+notes.txt
+TODO.txt
+targets.txt

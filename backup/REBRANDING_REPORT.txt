@@ -1,0 +1,118 @@
+=======================================================
+  REBRANDING REPORT: danploit → narativa-xploit
+=======================================================
+
+Date: $(date)
+Status: ✅ COMPLETED SUCCESSFULLY
+
+---
+
+📋 SUMMARY OF CHANGES
+---
+
+1. FILE RENAMING
+   ✓ danploit.py → narativa-xploit.py (root)
+   ✓ core/danploit.py → core/narativa-xploit.py
+
+2. CODE REFERENCES UPDATED
+   ✓ Wrapper script (narativa-xploit.py)
+   ✓ Core script banner and branding
+   ✓ SMTP cracker test email
+   ✓ All import statements
+
+3. DOCUMENTATION UPDATED
+   ✓ README.md (all references)
+   ✓ docs/USAGE.md (all references)
+   ✓ docs/CHANGELOG.md (all references)
+   ✓ BACKUP_INFO.txt
+
+4. HELPER SCRIPTS UPDATED
+   ✓ scripts/run_haxor.py
+   ✓ scripts/run_haxor_auto.py
+
+---
+
+🔍 VERIFICATION RESULTS
+---
+
+Total "danploit" references found: 0
+Total "Danploit" references found: 0
+
+✅ All references successfully updated!
+
+---
+
+📁 NEW PROJECT STRUCTURE
+---
+
+narativa-xploit/
+├── narativa-xploit.py          ← Main entry point
+├── core/
+│   └── narativa-xploit.py      ← Core application
+├── modules/                     ← Feature modules
+├── payloads/                    ← Attack payloads
+├── config/                      ← Configuration
+├── data/                        ← Data storage
+├── output/                      ← Results
+├── scripts/                     ← Helper scripts
+└── docs/                        ← Documentation
+
+---
+
+🚀 USAGE
+---
+
+Run the tool:
+    python3 narativa-xploit.py
+
+Extract domains:
+    cd scripts
+    python3 run_haxor_auto.py
+
+Read documentation:
+    cat README.md
+    cat docs/USAGE.md
+
+---
+
+✨ BRANDING CHANGES
+---
+
+Old Name: Danploit
+New Name: Narativa-Xploit
+
+Version: v2.0
+Author: @mrd4nd2 / @dandierexploit
+
+Banner: Updated with new ASCII art
+Email: narativa-xploit@gmail.com
+
+---
+
+📝 FILES MODIFIED
+---
+
+1. narativa-xploit.py (wrapper)
+2. core/narativa-xploit.py (main app)
+3. README.md
+4. docs/USAGE.md
+5. docs/CHANGELOG.md
+6. scripts/run_haxor.py
+7. scripts/run_haxor_auto.py
+8. modules/exploits/smtp_cracker.py
+9. BACKUP_INFO.txt
+
+Total: 9 files updated
+
+---
+
+✅ REBRANDING COMPLETE!
+---
+
+The project has been successfully rebranded from
+"danploit" to "narativa-xploit".
+
+All references have been updated and verified.
+The tool is ready to use with the new name.
+
+=======================================================
